@@ -2,7 +2,7 @@
 
 A structured self-study path through Python, data analysis, SQL and backend engineering, one small lesson or project per day. Every folder contains a concept note, runnable code, an exercise and a notes section.
 
-**Progress: Day 2 of 120**  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (2%)
+**Progress: Day 3 of 120**  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (2%)
 
 ## Syllabus
 
@@ -10,7 +10,7 @@ A structured self-study path through Python, data analysis, SQL and backend engi
 |---:|---|---|:---:|
 | 1 | Python Foundations | [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types) | ✅ |
 | 2 | Python Foundations | [Strings and f-Strings](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-002-strings-and-f-strings) | ✅ |
-| 3 | Python Foundations | Lists and Slicing | ⬜ |
+| 3 | Python Foundations | [Lists and Slicing](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-003-lists-and-slicing) | ✅ |
 | 4 | Python Foundations | Dicts and Sets | ⬜ |
 | 5 | Python Foundations | Control Flow | ⬜ |
 | 6 | Python Foundations | Loops and Comprehensions | ⬜ |
