@@ -2,7 +2,7 @@
 
 A structured self-study path through Python, data analysis, SQL and backend engineering, one small lesson or project per day. Every folder contains a concept note, runnable code, an exercise and a notes section.
 
-**Progress: Day 4 of 120**  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (3%)
+**Progress: Day 5 of 120**  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (4%)
 
 ## Syllabus
 
@@ -12,7 +12,7 @@ A structured self-study path through Python, data analysis, SQL and backend engi
 | 2 | Python Foundations | [Strings and f-Strings](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-002-strings-and-f-strings) | ✅ |
 | 3 | Python Foundations | [Lists and Slicing](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-003-lists-and-slicing) | ✅ |
 | 4 | Python Foundations | [Dicts and Sets](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-004-dicts-and-sets) | ✅ |
-| 5 | Python Foundations | Control Flow | ⬜ |
+| 5 | Python Foundations | [Control Flow](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-005-control-flow) | ✅ |
 | 6 | Python Foundations | Loops and Comprehensions | ⬜ |
 | 7 | Python Foundations | Functions and Default Arguments | ⬜ |
 | 8 | Python Foundations | *args and **kwargs | ⬜ |
