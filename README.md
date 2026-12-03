@@ -2,7 +2,7 @@
 
 A structured self-study path through Python, data analysis, SQL and backend engineering, one small lesson or project per day. Every folder contains a concept note, runnable code, an exercise and a notes section.
 
-**Progress: Day 7 of 120**  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (6%)
+**Progress: Day 8 of 120**  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (7%)
 
 ## Syllabus
 
@@ -15,7 +15,7 @@ A structured self-study path through Python, data analysis, SQL and backend engi
 | 5 | Python Foundations | [Control Flow](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-005-control-flow) | ✅ |
 | 6 | Python Foundations | [Loops and Comprehensions](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-006-loops-and-comprehensions) | ✅ |
 | 7 | Python Foundations | [Functions and Default Arguments](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-007-functions-and-default-arguments) | ✅ |
-| 8 | Python Foundations | *args and **kwargs | ⬜ |
+| 8 | Python Foundations | [*args and **kwargs](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-008-args-and-kwargs) | ✅ |
 | 9 | Python Foundations | Error Handling | ⬜ |
 | 10 | Python Foundations | File I/O with pathlib | ⬜ |
 | 11 | Python Foundations | Working with JSON | ⬜ |
