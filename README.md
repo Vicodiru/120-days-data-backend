@@ -2,7 +2,7 @@
 
 A structured self-study path through Python, data analysis, SQL and backend engineering, one small lesson or project per day. Every folder contains a concept note, runnable code, an exercise and a notes section.
 
-**Progress: Day 12 of 120**  ▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (10%)
+**Progress: Day 13 of 120**  ▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (11%)
 
 ## Syllabus
 
@@ -20,7 +20,7 @@ A structured self-study path through Python, data analysis, SQL and backend engi
 | 10 | Python Foundations | [File I/O with pathlib](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-010-file-i-o-with-pathlib) | ✅ |
 | 11 | Python Foundations | [Working with JSON](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-011-working-with-json) | ✅ |
 | 12 | Python Foundations | [Reading CSV Data](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-012-reading-csv-data) | ✅ |
-| 13 | Python Foundations | Counter and defaultdict | ⬜ |
+| 13 | Python Foundations | [Counter and defaultdict](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-013-counter-and-defaultdict) | ✅ |
 | 14 | Python Foundations | Dataclasses | ⬜ |
 | 15 | Python Foundations | Project: LRU Cache with TTL | ⬜ |
 | 16 | Python Foundations | Decorators | ⬜ |
