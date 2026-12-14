@@ -2,7 +2,7 @@
 
 A structured self-study path through Python, data analysis, SQL and backend engineering, one small lesson or project per day. Every folder contains a concept note, runnable code, an exercise and a notes section.
 
-**Progress: Day 17 of 120**  ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (14%)
+**Progress: Day 18 of 120**  ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (15%)
 
 ## Syllabus
 
@@ -25,7 +25,7 @@ A structured self-study path through Python, data analysis, SQL and backend engi
 | 15 | Python Foundations | [Project: LRU Cache with TTL](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-015-project-lru-cache-with-ttl) | ✅ |
 | 16 | Python Foundations | [Decorators](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-016-decorators) | ✅ |
 | 17 | Python Foundations | [Generators](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-017-generators) | ✅ |
-| 18 | Python Foundations | itertools | ⬜ |
+| 18 | Python Foundations | [itertools](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-018-itertools) | ✅ |
 | 19 | Python Foundations | Dates and Times | ⬜ |
 | 20 | Python Foundations | Regular Expressions | ⬜ |
 | 21 | Python Foundations | Logging | ⬜ |
