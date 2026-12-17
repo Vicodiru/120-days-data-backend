@@ -2,7 +2,7 @@
 
 A structured self-study path through Python, data analysis, SQL and backend engineering, one small lesson or project per day. Every folder contains a concept note, runnable code, an exercise and a notes section.
 
-**Progress: Day 20 of 120**  ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (17%)
+**Progress: Day 21 of 120**  ▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (18%)
 
 ## Syllabus
 
@@ -28,7 +28,7 @@ A structured self-study path through Python, data analysis, SQL and backend engi
 | 18 | Python Foundations | [itertools](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-018-itertools) | ✅ |
 | 19 | Python Foundations | [Dates and Times](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-019-dates-and-times) | ✅ |
 | 20 | Python Foundations | [Regular Expressions](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-020-regular-expressions) | ✅ |
-| 21 | Python Foundations | Logging | ⬜ |
+| 21 | Python Foundations | [Logging](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-021-logging) | ✅ |
 | 22 | Python Foundations | Command-Line Tools with argparse | ⬜ |
 | 23 | Python Foundations | Type Hints | ⬜ |
 | 24 | Python Foundations | Unit Testing with unittest | ⬜ |
