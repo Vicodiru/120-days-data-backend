@@ -2,7 +2,7 @@
 
 A structured self-study path through Python, data analysis, SQL and backend engineering, one small lesson or project per day. Every folder contains a concept note, runnable code, an exercise and a notes section.
 
-**Progress: Day 27 of 120**  ▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (22%)
+**Progress: Day 28 of 120**  ▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (23%)
 
 ## Syllabus
 
@@ -35,7 +35,7 @@ A structured self-study path through Python, data analysis, SQL and backend engi
 | 25 | Python Foundations | [Classes and Objects](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-025-classes-and-objects) | ✅ |
 | 26 | Python Foundations | [Context Managers](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-026-context-managers) | ✅ |
 | 27 | Python Foundations | [Files and Folders](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-027-files-and-folders) | ✅ |
-| 28 | Python Foundations | Sorting with key Functions | ⬜ |
+| 28 | Python Foundations | [Sorting with key Functions](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-028-sorting-with-key-functions) | ✅ |
 | 29 | Python Foundations | Recursion and Memoization | ⬜ |
 | 30 | Python Foundations | Project: Access Log Analyzer | ⬜ |
 | 31 | Data Analysis & Statistics | DataFrame Basics | ⬜ |
