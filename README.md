@@ -2,7 +2,7 @@
 
 A structured self-study path through Python, data analysis, SQL and backend engineering, one small lesson or project per day. Every folder contains a concept note, runnable code, an exercise and a notes section.
 
-**Progress: Day 34 of 120**  ▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (28%)
+**Progress: Day 35 of 120**  ▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱  (29%)
 
 ## Syllabus
 
@@ -42,7 +42,7 @@ A structured self-study path through Python, data analysis, SQL and backend engi
 | 32 | Data Analysis & Statistics | [Reading CSV with pandas](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-032-reading-csv-with-pandas) | ✅ |
 | 33 | Data Analysis & Statistics | [Selecting with loc and iloc](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-033-selecting-with-loc-and-iloc) | ✅ |
 | 34 | Data Analysis & Statistics | [Filtering Rows](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-034-filtering-rows) | ✅ |
-| 35 | Data Analysis & Statistics | Handling Missing Values | ⬜ |
+| 35 | Data Analysis & Statistics | [Handling Missing Values](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-035-handling-missing-values) | ✅ |
 | 36 | Data Analysis & Statistics | Data Types and Conversion | ⬜ |
 | 37 | Data Analysis & Statistics | Sorting and Ranking | ⬜ |
 | 38 | Data Analysis & Statistics | GroupBy and Aggregation | ⬜ |
